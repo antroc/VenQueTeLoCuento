@@ -3,10 +3,10 @@ title: "Ciudad abandonada en Espinardo"
 date: 2026-11-01
 tags: ["patrimonio", "arquitectura"]
 images:
+  - "/img/blog/mural-ceramico-carmen-escorial.jpg"
   - "/img/blog/conjunto-ciudad-abandonada.jpg"
   - "/img/blog/arquitecto-enrique.jpg"
   - "/img/blog/mural-ceramico-vicente-viudes.jpg"
-  - "/img/blog/mural-ceramico-carmen-escorial.jpg"
   - "/img/blog/gimnasio-1.jpg"
   - "/img/blog/gimnasio-2.jpg"
 description: "En pleno campus de Espinardo sobrevive, abandonado, un complejo social de los años sesenta firmado por Enrique Sancho Ruano, con murales de Vicente Viudes y Carmen Escorial."
